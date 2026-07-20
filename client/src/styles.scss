@@ -1,0 +1,46 @@
+:host {
+  --bg-color: #F8FAFC;
+  --surface-color: #FFFFFF;
+  --surface-hover: #F1F5F9;
+  --text-color: #0F172A;
+  --muted-color: #64748B;
+  --border-color: #E2E8F0;
+  --surface-rgb: 255, 255, 255;
+  --primary-color: #2563EB;
+  --accent-color: #14B8A6;
+}
+
+body.dark-theme, .dark-theme {
+  --bg-color: #0F172A;
+  --surface-color: #1E293B;
+  --surface-hover: #334155;
+  --text-color: #F8FAFC;
+  --muted-color: #94A3B8;
+  --border-color: #334155;
+  --surface-rgb: 30, 41, 59;
+  --primary-color: #3B82F6;
+  --accent-color: #2DD4BF;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg-color); color: var(--text-color); transition: background 0.3s, color 0.3s; }
+
+.mat-mdc-card { background: var(--surface-color) !important; color: var(--text-color) !important; }
+.mat-mdc-form-field-subscript-wrapper { display: none; }
+.mdc-text-field--outlined { --mdc-outlined-text-field-container-shape: 12px; }
+.mat-mdc-form-field { width: 100%; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted-color); }
+
+.markdown pre { background: #1E293B; padding: 1rem; border-radius: 12px; overflow-x: auto; color: #F8FAFC; }
+.markdown code { font-family: 'Fira Code', monospace; font-size: 0.9em; }
+.markdown p { margin: 0 0 0.75rem; }
+.markdown ul, .markdown ol { margin-left: 1.5rem; }
+
+a { color: var(--primary-color); }
